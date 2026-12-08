@@ -1,0 +1,64 @@
+HOUSEHOLD SPENDING ANALYSIS - JOINT ACCOUNT, LAST 3 MONTHS
+Source: statements.csv (all amounts in EUR, debits shown as positive spending)
+Income: 2 salaries (Kuiper Stellar Transport 2,600 + Lumio 3,400) = 6,000.00 per month
+
+1. SPENDING BY CATEGORY
+| Category                          | 3 months ago | 2 months ago | Last month | Total     |
+|-----------------------------------|--------------|--------------|------------|-----------|
+| Housing (rent + electricity)      | 2,145.40     | 2,152.10     | 2,138.60   | 6,436.10  |
+| Food (supermarket + market)       | 570.95       | 847.60       | 578.60     | 1,997.15  |
+| Transport (pass, fuel, parking)   | 224.40       | 268.80       | 224.40     | 717.60    |
+| Insurance (home x2, spacecar)     | 134.00       | 134.00       | 134.00     | 402.00    |
+| Telecom (broadband + 2 phones)    | 85.00        | 85.00        | 85.00      | 255.00    |
+| Subscriptions (streaming, music, gym, Prime) | 80.97 | 80.97     | 113.96     | 275.90    |
+| Leisure (cinema, restaurants, outings, books) | 232.00 | 102.90   | 72.00      | 406.90    |
+| Children (holiday club, school)   | 0.00         | 240.00       | 197.60     | 437.60    |
+| Health (pharmacy)                 | 23.80        | 0.00         | 15.40      | 39.20     |
+| Moving (boxes)                    | 0.00         | 0.00         | 54.90      | 54.90     |
+| Total                             | 3,496.52     | 3,911.37     | 3,614.46   | 11,022.35 |
+
+Notes:
+- Average monthly spending: 3,674.12. Average left over each month: about 2,326 out of 6,000 of income.
+- Housing alone is 58% of all spending (rent 2,050 = 34% of net income).
+- "2 months ago" Food includes a probable double debit of 132.40 (see anomalies); without it Food is 715.20.
+
+2. ANOMALIES
+| Date                         | Label                                                  | Amount (€)     | Problem |
+|------------------------------|--------------------------------------------------------|----------------|---------|
+| Day 12, every month          | DD STREAMGALAXY (x2)                                   | 12.99 + 12.99  | The same streaming service is debited twice every month: two accounts or a duplicated direct debit. One is useless. |
+| 2 months ago, day 14         | CARD HYPERION SUPERMARKET (x2)                         | 132.40 + 132.40| Two identical card payments, same shop, same day, same amount: very likely a double debit. Ask the bank/shop for a refund of 132.40. |
+| Last month, day 12           | DD STREAMGALAXY                                        | 15.99          | One of the two StreamGalaxy debits went from 12.99 to 15.99 (+3.00, +23%) without any change on our side: price increase to check. |
+| Last month, day 14           | DD GALACTIC PRIME MONTHLY SUBSCRIPTION                 | 29.99          | New direct debit that never appeared before: probably a free trial that turned into a paid subscription. Check if anyone actually signed up. |
+| Day 7 and 8, every month     | DD VOGON INSURANCE HOME + DD TOWEL INSURANCE HOME CONTENTS | 42.00 + 38.00 | Two home insurance policies for the same home: home contents are normally already covered by the home (multi-risk) policy, so we are paying twice for the same cover. |
+| 2 months ago, day 27         | CARD FUEL ORBITAL STATION 7                            | 112.80         | Fuel is 68.40 in the other two months; this fill-up is 65% higher. Minor - check it matches a real trip (e.g. the water park outing). |
+
+3. SAVINGS
+| Saving                                                        | Calculation                                  | Gain over a year (€) |
+|---------------------------------------------------------------|----------------------------------------------|----------------------|
+| Cancel the duplicate StreamGalaxy subscription (the 15.99 one) | 15.99 x 12 months                            | 191.88               |
+| Cancel the Galactic Prime subscription                         | 29.99 x 12 months                            | 359.88               |
+| Keep only one home insurance (drop Towel home contents, 38.00/month) - to be done anyway when insuring the new home | 38.00 x 12 months | 456.00 |
+| Total                                                          |                                              | 1,007.76             |
+
+Plus a one-off: claim back the double supermarket debit = 132.40.
+Already saved by the move (not counted above): Light City parking 60, Light City transport pass 96, Zaphod Fitness Light City 45 = 201/month (2,412/year).
+
+4. MONTHLY BUDGET ON MAGRATHEA
+| Item                    | Monthly amount (€) | Comment |
+|-------------------------|--------------------|---------|
+| Rent                    | 1,650              | Charges included (was 2,050: -400/month). |
+| Electricity             | 95                 | 3-month average on Light Power was 95.37; new supplier to set up. |
+| Food                    | 620                | Average groceries over 3 months, excluding the double debit (621.58). |
+| Transport               | 85                 | Fuel only (3-month average 83.20). Light City pass (96) and residence parking (60) dropped; check whether a Magrathea pass or parking is needed. |
+| Insurance               | 96                 | One home insurance (42) + spacecar (54). New home policy to request a quote for. |
+| Telecom                 | 85                 | Broadband 35 + 2 phone plans 50; transfer the broadband line to the new address. |
+| Subscriptions           | 23                 | One StreamGalaxy (12.99) + Babel Music family (9.99). Gym Zaphod Light City and Galactic Prime cancelled. |
+| Leisure                 | 135                | 3-month average (cinema, restaurants, outings, books). |
+| Children                | 110                | School canteen (same as last month, to confirm with the new school). One-off costs (holiday club, supplies) not included. |
+| Health                  | 15                 | Pharmacy, 3-month average 13.07. |
+| Total                   | 2,914              | vs 3,674 average per month today: about -760 per month. |
+
+Notes:
+- With the current income (6,000/month) this budget leaves about 3,086/month, to rebuild savings after the moving costs.
+- If the partner's salary changes with the move (Magrathea Planet Works offers 2,900 to 3,300 instead of 2,600), income becomes 6,300 to 6,700.
+- Not included: one-off moving costs (removals, deposit for the new lease, new school supplies).
